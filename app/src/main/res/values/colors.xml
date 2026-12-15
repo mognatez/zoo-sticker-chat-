@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="zoo_bg">#121B22</color>
+    <color name="zoo_panel">#1F2C34</color>
+    <color name="zoo_text">#E9EDEF</color>
+    <color name="zoo_sub">#8696A0</color>
+    <color name="zoo_input">#2A3942</color>
+    <color name="zoo_green">#00A884</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="bubble_in">#1F2C34</color>
+    <color name="bubble_out">#005C4B</color>
+</resources>

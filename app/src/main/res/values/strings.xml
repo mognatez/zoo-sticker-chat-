@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Zoo Sticker Chat</string>
+
+    <string name="welcome">Benvenuto nello Zoo 🐾</string>
+    <string name="welcome_sub">Scegli il tuo nome e la tua community animale. Il colore e lo sfondo dell\'app cambieranno con il tuo miracolo!</string>
+    <string name="your_name">Il tuo nome</string>
+    <string name="choose_community">Scegli la tua community</string>
+    <string name="enter">Entra nello Zoo</string>
+    <string name="enter_name">Scrivi prima il tuo nome!</string>
+
+    <string name="community_of">Community %1$s</string>
+    <string name="my_id">Il tuo ID: %1$s 📋</string>
+    <string name="id_copied">ID copiato! Condividilo con i tuoi amici</string>
+    <string name="online">Connesso allo Zoo</string>
+    <string name="connecting">Connessione…</string>
+
+    <string name="tab_chats">Chat</string>
+    <string name="tab_maker">Crea</string>
+    <string name="tab_profile">Profilo</string>
+
+    <string name="chats">Chats</string>
+    <string name="new_chat">＋ Nuova chat con un ID</string>
+    <string name="no_chats">Ancora nessuna chat.\nTocca \"Nuova chat con un ID\" e scrivi l\'ID di un amico (o fatti mandare il tuo!).</string>
+    <string name="say_hi">Dì ciao 👋</string>
+    <string name="preview_sticker">Sticker %1$s con audio</string>
+    <string name="delete_chat">Eliminare la chat?</string>
+    <string name="delete">Elimina</string>
+
+    <string name="new_chat_title">Nuova chat</string>
+    <string name="new_chat_msg">Inserisci l\'ID Zoo del tuo amico (es. ZOO-AB12CD). Chiunque abbia il tuo ID può scriverti.</string>
+    <string name="peer_id_hint">ZOO-XXXXXX</string>
+    <string name="open">Apri</string>
+    <string name="invalid_id">ID non valido</string>
+
+    <string name="search_title">Cerca l\'audio per i tuoi sticker</string>
+    <string name="search_hint">Scrivi almeno 2 lettere</string>
+    <string name="search">Cerca</string>
+    <string name="searching">Cerco gli audio…</string>
+    <string name="no_results">Nessun audio trovato, prova un\'altra parola</string>
+    <string name="my_stickers">I miei sticker con audio</string>
+    <string name="add">Salva</string>
+    <string name="send">Invia</string>
+    <string name="choose_emoji">Scegli la faccia dello sticker</string>
+    <string name="sticker_saved">Sticker salvato nei tuoi preferiti! 🎉</string>
+    <string name="tap_to_play">Tocca per ascoltare 👆</string>
+    <string name="send_in_chat">Invia in una chat</string>
+    <string name="no_chats_yet">Prima apri una chat con un ID amico</string>
+    <string name="send_to">Invia a…</string>
+    <string name="sent">Inviato! ✅</string>
+
+    <string name="profile">Profilo</string>
+    <string name="copy_id">📋 Copia il mio ID</string>
+    <string name="share_id">📤 Condividi il mio ID</string>
+    <string name="share_id_text">Ciao! Sono %1$s su Zoo Sticker Chat 🐾\nAggiungimi col mio ID: %2$s</string>
+    <string name="wa_stickers">🟢 Aggiungi sticker a WhatsApp</string>
+    <string name="no_stickers_wa">Crea prima qualche sticker nella tab Crea!</string>
+    <string name="open_wa_manual">Apri WhatsApp → chat → emoji → sticker ➕ per aggiungere il pacchetto Zoo</string>
+    <string name="wa_note">Gli sticker WhatsApp sono immagini: l\'audio si sente nella chat dello Zoo. Su WhatsApp li mandi come immagine.</string>
+    <string name="privacy_note">La chat usa un server pubblico: chi ha il tuo ID ti può scrivere. Non mandare segreti 😉</string>
+
+    <string name="pick_sticker">Scegli uno sticker</string>
+    <string name="no_stickers_create">Non hai ancora sticker: creati uno nella tab Crea!</string>
+
+    <string name="write_msg">Scrivi un messaggio…</string>
+</resources>
