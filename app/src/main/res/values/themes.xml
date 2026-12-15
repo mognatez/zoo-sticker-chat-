@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Zoo" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">@color/zoo_bg</item>
+        <item name="colorPrimary">@color/zoo_green</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:statusBarColor">@color/zoo_bg</item>
+        <item name="android:navigationBarColor">@color/zoo_bg</item>
+    </style>
+</resources>
